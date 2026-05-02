@@ -1,0 +1,151 @@
+# .gitignore for NeuroSketch AI
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Models (too large, generate on demand)
+models/*.pkl
+models/*.h5
+models/*.pth
+models/*.pt
+
+# Data
+data/raw/**
+data/processed/*.npy
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Logs
+logs/
+*.log
+*.err
+
+# System
+.env
+.env.local
+.env.*.local
+
+# Generated files
+*.exe
+*.o
+*.a
+*.so
+*.dylib
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+*.lnk
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyCharm
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+settings.json
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+
+# IDE
+.sublime-project
+.sublime-workspace
+
+# OS X
+.AppleDouble
+.LSOverride
+._*
+
+# Environment variables
+.env
+.env.local
+
+# Secrets
+secrets.json
+config.local.py
+
+# Build artifacts
+/build
+/dist
+/egg-info
+*.egg
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Dependencies
+pip-log.txt
+pip-delete-this-directory.txt
+
+# CI/CD
+.github/workflows/
+.circleci/
+
+# Package lock files
+package-lock.json
+yarn.lock
+
+# Python
+*.pyo
+*.pyc
+.pytest_cache/
+
+# Misc
+.DS_Store
+desktop.ini
+Thumbs.db
